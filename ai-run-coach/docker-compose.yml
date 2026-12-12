@@ -1,6 +1,6 @@
 services:
   hub:
-    image: ghcr.io/edge33/ai-run-coach:v0.3.1@sha256:560dbe1e81c89b339a6cba26ff73c04e2e459743308f7f9143614ef96a893bda
+    image: ghcr.io/edge33/ai-run-coach:v0.3.2@sha256:f20ae79bc45bd21587b76124fea45476cc989fe2a4460dd5b7c0fba1f10c97d1
     restart: unless-stopped
     container_name: ai-run-coach
     environment:
