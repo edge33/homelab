@@ -1,6 +1,6 @@
 services:
   garage-bot:
-    image: ghcr.io/edge33/garage-bot:v1.1.2@sha256:5eda832fdca409c351441ca54494fe4b0859e65d979a4228c6f6ae889843aa0e
+    image: ghcr.io/edge33/garage-bot:v1.1.3@sha256:10b6406bc38a1b7db87e9fec021cb8ede8ad9a3a0cc78735efed080bea13be2b
     container_name: garage-bot
     env_file: .env
     init: true
