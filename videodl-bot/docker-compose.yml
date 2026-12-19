@@ -1,6 +1,6 @@
 services:
   videodl-bot:
-    image: ghcr.io/edge33/videodl-bot:0.2.1@sha256:50e1788607612835560a42dbc9cd8556f2a47ccbeac4628be3f758d06a6c5c92
+    image: ghcr.io/edge33/videodl-bot:0.2.2@sha256:b03c56d91c9da870541634a553675e16915535aa96dfa1e4906a9690c3b9678b
     container_name: videodl-bot
     user: "${PUID:-1000}:${PGID:-1000}"
     init: true
