@@ -11,9 +11,12 @@ Docker Compose stacks for:
 - [Jellyfin](jellyfin/README.md)
 - [Radarr](radarr/README.md)
 - [Sonarr](sonarr/README.md)
+- [Prowlarr](prowlarr/README.md)
 - [aMule](amule/README.md)
 - [Hermes Agent](hermes/README.md)
 - [Garage Bot](garage-bot/README.md)
+- [AI Run Coach](ai-run-coach/README.md)
+- [VideoDL Bot](videodl-bot/README.md)
 
 Use a Linux host with Docker Engine and the Compose plugin. Follow the service
 README for Compose setup and upstream links for application configuration.

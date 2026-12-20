@@ -8,6 +8,7 @@
 .ssh/
 
 # Service state can contain credentials, tokens, and private keys.
+/ai-run-coach/data/
 /amule/amule/
 /homeassistant/config/
 /hermes/data/
@@ -17,7 +18,10 @@
 /nginx-proxy-manager/letsencrypt/
 /pi-hole/etc-pihole/
 /pi-hole/etc-dnsmasq.d/
+/prowlarr/config/
 /qbittorrent/config/
 /radarr/config/
 /sonarr/config/
 /tailscale/tailscale-state/
+/videodl-bot/downloads/
+/videodl-bot/state/

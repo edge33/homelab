@@ -1,0 +1,16 @@
+services:
+  hub:
+    image: ghcr.io/edge33/ai-run-coach:v0.3.3@sha256:dfd86867a657b9db7f187f1864d9c82c104bffac85831fd5dfde7e8f1df32379
+    restart: unless-stopped
+    container_name: ai-run-coach
+    environment:
+      APP_ORIGINS: ${APP_ORIGINS:?Set APP_ORIGINS in .env}
+      GARMIN_API_KEY: ${GARMIN_API_KEY:-}
+      ATHLETE_TIMEZONE: ${ATHLETE_TIMEZONE:-Europe/Rome}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      GARMIN_REQUEST_INTERVAL_MS: ${GARMIN_REQUEST_INTERVAL_MS:-1000}
+    ports:
+      - "${BIND_IP:-127.0.0.1}:8082:8080"
+    volumes:
+      - ./data:/app/data
+    stop_grace_period: 30s
