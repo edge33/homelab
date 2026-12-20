@@ -18,6 +18,7 @@
 /nginx-proxy-manager/letsencrypt/
 /pi-hole/etc-pihole/
 /pi-hole/etc-dnsmasq.d/
+/prowlarr/config/
 /qbittorrent/config/
 /radarr/config/
 /tailscale/tailscale-state/
