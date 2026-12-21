@@ -12,7 +12,7 @@ services:
 
     volumes:
       - "${QBITTORRENT_CONFIG_PATH:?Set QBITTORRENT_CONFIG_PATH in .env}:/config"
-      - "${QBITTORRENT_DOWNLOADS_PATH:?Set QBITTORRENT_DOWNLOADS_PATH in .env}:/downloads"
+      - "${QBITTORRENT_DOWNLOADS_PATH:?Set QBITTORRENT_DOWNLOADS_PATH in .env}:/downloads/torrents"
 
     ports:
       - "8080:8080"

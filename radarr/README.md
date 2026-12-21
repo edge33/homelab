@@ -9,8 +9,9 @@ mkdir -p config
 
 If `.env` exists, edit it instead of copying. Set `RADARR_DATA_PATH` to an
 absolute host directory containing downloads and the movie library. When using
-qBittorrent, match its `QBITTORRENT_DOWNLOADS_PATH`; both containers see this
-directory at `/downloads`. With the example paths, a movie library at
+qBittorrent, set its `QBITTORRENT_DOWNLOADS_PATH` to the `torrents` subdirectory
+of `RADARR_DATA_PATH` so both containers see downloads at `/downloads/torrents`.
+With the example paths, a movie library at
 `/downloads/media/movies` is visible to Jellyfin at `/media/movies`.
 Create the host library directory and ensure UID/GID `1000:1000` can write to
 it, the downloads directory, and `./config`; adjust `PUID`/`PGID` in Compose if
