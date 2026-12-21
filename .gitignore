@@ -21,6 +21,7 @@
 /prowlarr/config/
 /qbittorrent/config/
 /radarr/config/
+/sonarr/config/
 /tailscale/tailscale-state/
 /videodl-bot/downloads/
 /videodl-bot/state/
