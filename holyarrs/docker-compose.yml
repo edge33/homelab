@@ -1,0 +1,17 @@
+services:
+  holyarrs:
+    image: holyarrs/holyarrs:1.4.13@sha256:f1dc18821053db396173b030e33315f04c7ac2231a881ac52067fef27b28fe31
+    container_name: holyarrs
+    restart: unless-stopped
+
+    environment:
+      PUID: 1000
+      PGID: 1000
+      TZ: Europe/Rome
+
+    volumes:
+      - "./config:/config"
+      - "${HOLYARRS_DATA_PATH:?Set HOLYARRS_DATA_PATH in .env}:/downloads"
+
+    ports:
+      - "6262:6262"
