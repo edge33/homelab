@@ -12,6 +12,7 @@ Docker Compose stacks for:
 - [Radarr](radarr/README.md)
 - [Sonarr](sonarr/README.md)
 - [Prowlarr](prowlarr/README.md)
+- [HolyArrs](holyarrs/README.md)
 - [aMule](amule/README.md)
 - [Hermes Agent](hermes/README.md)
 - [Garage Bot](garage-bot/README.md)
