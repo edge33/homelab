@@ -1,6 +1,6 @@
 services:
   holyarrs:
-    image: holyarrs/holyarrs:1.4.13@sha256:f1dc18821053db396173b030e33315f04c7ac2231a881ac52067fef27b28fe31
+    image: holyarrs/holyarrs:1.4.15@sha256:d0b69f2b3e4e901befb5c82790226a7577a009a188f7cf0f6c25921f0313e20d
     container_name: holyarrs
     restart: unless-stopped
 
